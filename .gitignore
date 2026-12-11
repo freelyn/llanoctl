@@ -1,0 +1,25 @@
+# Rust / Cargo
+/target
+**/*.rs.bk
+*.pdb
+
+# Coverage & profiling (cargo-llvm-cov, flamegraph, etc.)
+*.profraw
+*.profdata
+lcov.info
+flamegraph.svg
+
+# Editors & IDEs
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Local overrides & logs
+.env
+*.log
