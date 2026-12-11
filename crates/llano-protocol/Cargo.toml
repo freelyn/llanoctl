@@ -1,0 +1,15 @@
+[package]
+name = "llano-protocol"
+description = "no_std USB HID wire protocol codec and domain types for the llano v12 Ultra laptop cooling pad"
+readme = "README.md"
+edition.workspace = true
+version.workspace = true
+license.workspace = true
+repository.workspace = true
+authors.workspace = true
+
+[dependencies]
+thiserror = { workspace = true }
+
+[lints]
+workspace = true
